@@ -98,3 +98,27 @@ print(myvar)
 |day1 |420  |
 |day2 |380  |
 
+# DataFrames
+
+DataFrames 為 pandas 中的多維度資料集
+
+Series 像是 table 中的欄位(Column)，而 DataFrames 是整個 table
+
+```python
+import pandas as pd
+
+data = {
+    "calories": [420, 380, 390],
+    "duration": [50, 40, 45]
+}
+
+myvar = pd.DataFrame(data)
+
+print(myvar)
+```
+
+|label|calories|duration|
+|-----|--------|--------|
+|0    |420    |50|
+|1    |380    |40|
+|2    |390    |45|
