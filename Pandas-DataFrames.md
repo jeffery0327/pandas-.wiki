@@ -27,16 +27,11 @@ print(myvar)
 Pandas 使用 `loc` 的屬性值，回傳一個或多個特定的資料列
 
 ```python
-import pandas as pd
-
-data = {
-    "calories": [420, 380, 390],
-    "duration": [50, 40, 45]
-}
-
-myvar = pd.DataFrame(data)
-
 print(myvar.loc[0])
 ```
 
+```cmd
+calories    420
+duration     50
+```
 > 範例回傳的為一個 Pandas **Series**
