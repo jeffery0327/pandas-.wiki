@@ -1,3 +1,3 @@
 Welcome to the pandas- wiki!
 
-[test](/Home)
+[test](/pandas-/wiki/Home)
