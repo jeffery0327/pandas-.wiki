@@ -13,6 +13,8 @@
 1. [Pandas ‐ Analyzing DataFrames](https://github.com/jeffery0327/pandas-/wiki/Pandas-%E2%80%90-Analyzing-DataFrames)
 
 # 所有API分類
+[API reference](https://pandas.pydata.org/docs/reference/index.html)
+
 
 ## sql語句
 
