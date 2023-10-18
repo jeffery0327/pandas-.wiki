@@ -16,6 +16,14 @@
 [API reference](https://pandas.pydata.org/docs/reference/index.html)
 
 
-## sql語句
+## DataFrame
+
+### 轉換
+1. [dtypes](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dtypes.html)
+1. select_dtypes
+
+### 欄位
+1. columns
+
 
 
