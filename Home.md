@@ -261,4 +261,5 @@
 1. [pandas.DataFrame.to_markdown](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_markdown.html)
 
 
-
+# 待學習
+https://www.geeksforgeeks.org/python-pandas-dataframe-where/
